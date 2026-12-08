@@ -15,6 +15,7 @@ import { ManualClientForm } from "@/components/admin/ManualClientForm";
 
 const VISIBLE_PRICE_KEYS = new Set([
   "gutter_flatface_6", "gutter_flatface_7", "gutter_flatface_8",
+    "gutter_kstyle_7", "gutter_kstyle_8", "gutter_square_6", "gutter_square_7",
   "gutter_onepencil_6", "gutter_onepencil_7", "gutter_onepencil_8",
   "gutter_doublepencil_6", "gutter_doublepencil_7", "gutter_doublepencil_8",
   "gutter_kstyle_6",
