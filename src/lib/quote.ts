@@ -1,9 +1,11 @@
-export type StyleKey = "flatface" | "onepencil" | "doublepencil" | "kstyle";
+export type StyleKey = "flatface" | "onepencil" | "doublepencil" | "kstyle" | "square";
 
 export const STYLES: { key: StyleKey; name: string; sizes: number[] }[] = [
   { key: "flatface", name: "Flat Face", sizes: [6, 7, 8] },
   { key: "onepencil", name: "Flat Face One Pencil", sizes: [6, 7, 8] },
   { key: "doublepencil", name: "Flat Face Double Pencil", sizes: [6, 7, 8] },
+  { key: "kstyle", name: "K Style", sizes: [6, 7, 8] },
+  { key: "square", name: "Square", sizes: [6, 7] },
 ];
 
 export type PriceMap = Record<string, number>;
@@ -11,6 +13,10 @@ export type SettingsMap = Record<string, string>;
 
 export const DEFAULT_PRICES: PriceMap = {
   gutter_kstyle_6: 6,
+  gutter_kstyle_7: 8,
+  gutter_kstyle_8: 8,
+  gutter_square_6: 8,
+  gutter_square_7: 8,
   gutter_flatface_7: 7,
   gutter_flatface_8: 8,
   gutter_onepencil_6: 6,
